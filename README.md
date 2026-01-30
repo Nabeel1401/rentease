@@ -1,22 +1,22 @@
-# 🏠 RentEase – Smart Rental Property Platform
+# RentEase – Smart Rental Property Platform
 
 RentEase is a full-stack MERN (MongoDB, Express, React, Node.js) web application designed to simplify property rentals for tenants, landlords, and PG operators. It offers intelligent property recommendations, Vastu/Feng Shui-based scoring, and a user-friendly rating system.
 
 ---
 
-## 🚀 Features
+## Features
 
-- 🔍 **Smart Search & Filters** – Browse properties by type (Residential, Commercial, PG), location, rent, furnishing, and more.
-- 🧠 **Pricing Recommendation Engine** – Suggests fair rent based on location, amenities, and Vastu/Feng Shui compatibility.
-- 🧭 **Vastu/Feng Shui Evaluation** – Calculates compatibility using user-inputted questionnaire results.
-- ⭐ **Ratings & Reviews** – Tenants, landlords, and properties can be rated using a 5-star system.
-- 📋 **Property Details & Dealer Info** – View full property specs, dealer profiles, and send inquiries.
-- 🛠️ **Admin Dashboard** – Manage users, properties, and platform-wide settings.
-- 🖼️ **Image Upload & Gallery** – Upload property photos, with images stored locally and paths in MongoDB.
+- **Smart Search & Filters** – Browse properties by type (Residential, Commercial, PG), location, rent, furnishing, and more.
+- **Pricing Recommendation Engine** – Suggests fair rent based on location, amenities, and Vastu/Feng Shui compatibility.
+- **Vastu/Feng Shui Evaluation** – Calculates compatibility using user-inputted questionnaire results.
+- **Ratings & Reviews** – Tenants, landlords, and properties can be rated using a 5-star system.
+- **Property Details & Dealer Info** – View full property specs, dealer profiles, and send inquiries.
+- **Admin Dashboard** – Manage users, properties, and platform-wide settings.
+- **Image Upload & Gallery** – Upload property photos, with images stored locally and paths in MongoDB.
 
 ---
 
-## 🧰 Tech Stack
+## Tech Stack
 
 - **Frontend**: React.js, Material-UI, React Router
 - **Backend**: Node.js, Express.js
@@ -26,7 +26,7 @@ RentEase is a full-stack MERN (MongoDB, Express, React, Node.js) web application
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 ![image](https://github.com/user-attachments/assets/902179b7-28b6-421b-b9cc-53c28c4c3c7b)
 ![image](https://github.com/user-attachments/assets/c91821da-d636-4a37-9698-bffefb3c1982)
 ![image](https://github.com/user-attachments/assets/14640f54-cd73-469c-88ba-f9eef0c7e2c4)
@@ -50,7 +50,7 @@ RentEase is a full-stack MERN (MongoDB, Express, React, Node.js) web application
 
 ---
 
-## ⚙️ Installation
+## Installation
 
 ```bash
 # Clone the repository
